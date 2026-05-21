@@ -117,7 +117,7 @@ def on_mouse_move(event, x, y, flags, param):
 if __name__ == '__main__':
     marker_size = 100
     # Load image
-    fname = 'farm-animal-photography-rob-macinnis-8.jpg'
+    fname = 'group_of_people__picture_with_public_domain_license.jpg'
     img_orig = cv2.imread(fname)
     img_orig = cv2.resize(img_orig, None, fx=0.5, fy=0.5)
     markers = load_markers(marker_size)
