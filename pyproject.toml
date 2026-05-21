@@ -1,0 +1,11 @@
+[project]
+name = "aruco-monitor-tracker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python>=4.13.0.92",
+    "pupil-labs-realtime-api>=1.8.0",
+    "spyder-kernels==3.1",
+]
